@@ -1,0 +1,10 @@
+Software Engineering is the branch of computer science that focuses on designing, developing, testing, maintaining, and managing software applications systematically.
+What would you like to learn about Software Engineering?
+1. Fundamentals – Introduction to Software Engineering.
+2. Programming – C#, C++, Java, Python, PHP, JavaScript.
+3. Web Development – HTML, CSS, JavaScript, PHP, MySQL.
+4. Software Design – UML, SDLC, software architecture.
+5. Database Systems – SQL, database design, normalization.
+6. Software Testing – Testing techniques and debugging.
+7. Career Development – Skills, roadmap, CV, internships, freelancing.
+8. Exam Preparation – MCQs, True/False, short answers, and practical questions.
